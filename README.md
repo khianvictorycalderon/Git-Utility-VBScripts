@@ -9,6 +9,7 @@ A collection of VBScript utilities for automating common Git operations on Windo
 - [Prerequisites](#prerequisites)
 - [Scripts Overview](#scripts-overview)
 - [Usage](#usage)
+- [Notes](#notes)
 - [License](#license)
 
 ---
@@ -36,6 +37,7 @@ Before using these scripts, make sure you have the following:
 | `lcl_atcmt.vbs` | Local commit script: adds and commits files without pushing to remote. |
 | `pl_atcmt.vbs` | Pulls the latest changes from `main`, then adds, commits, and pushes. |
 | `spc_dt_cmt.vbs` | Silently backdates commits across a range of dates with user-specified commit times. |
+| `spc_dt_nx_at_cmt.vbs` | Combines date-range backdating with multiple commits per day; fully silent except for a single final message. |
 
 ---
 
@@ -76,6 +78,12 @@ Before using these scripts, make sure you have the following:
 1. Run the script.
 2. Enter start date, end date, commit time, and target file.
 3. The script will create one commit per day silently for the specified range.
+
+### 8. Backdated Multiple Commits per Day (`spc_dt_nx_at_cmt.vbs`)
+1. Run the script.
+2. Enter start date, end date, commit time, target file, and number of commits per day.
+3. The script will silently create multiple commits per day across the specified date range.
+4. Only one final message appears after all commits are complete.
 
 ---
 
